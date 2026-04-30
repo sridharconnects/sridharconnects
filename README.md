@@ -1,151 +1,142 @@
-<!-- Banner -->
-<h1 align="center">👋 Hi, I'm <span style="color:#7FDBFF;">Sridhar</span></h1>
-<h3 align="center">Data Scientist • AI/ML Engineer • LLM Engineer • Generative AI • MLOps</h3>
+<div align="center">
 
-<p align="center">
-  <a href="mailto:connectwithsridharkandi@gmail.com">
-    <img src="https://img.shields.io/badge/Email-connectwithsridharkandi@gmail-D44638?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="www.linkedin.com/in/sridharconnects">
-    <img src="https://img.shields.io/badge/LinkedIn-Sridhar_K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+```
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║   SRIDHAR KANDI · DATA SCIENTIST / ML · AI ENGINEER          ║
+║   richmond, va · open to senior roles · est. 2020            ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+```
 
----
-
-## **🧑‍💻 About Me**
-I’m an **AI/ML Engineer With a strong **Computer Science foundation** and a **Data Science Master’s (UMBC)**, I specialize in:
-
-- Building industrial-grade **LLM systems**  
-- Developing **RAG platforms** for enterprise search  
-- Creating **GPU-optimized inference pipelines**  
-- Delivering **MLOps/LLMOps** for scalable production AI  
-- Solving real-world problems with **ML/DL at scale**
-
-✨ *I turn ideas into high-impact, production-ready AI solutions.*
-
----
-
-## **💼 Experience**
-
-
-
----
-
-## 🔭 Machine Learning & Deep Learning Models
-I’ve applied a wide range of ML/DL techniques in production systems, focusing on reliable, interpretable, and scalable solutions.
-
-• **Linear & Logistic Regression** — calibration & baseline modeling  
-• **SVM** — high-dimensional classification  
-• **Decision Trees / Random Forests** — fast, explainable tabular ML  
-• **KNN** — lightweight similarity search  
-• **Naive Bayes** — efficient text & streaming models  
-• **GBDT / XGBoost** — high-performance structured ML  
-• **Transformers** — NLP, vision & multimodal architectures  
-• **Embedding Models** — semantic search & representation learning  
-• **DNNs** — deep non-linear modeling  
-• **CNNs** — vision & spatial pattern extraction  
-• **RNNs / LSTM** — sequence modeling  
-• **Attention Mechanisms** — modern sequence understanding.  
-
-
-## 🤖 Generative AI & LLM Tools
-I build scalable, production-grade LLM systems with a focus on RAG pipelines, fine-tuning, inference optimization, and agentic workflows.
-
-• **LangChain / LangGraph** — LLM workflows & agents  
-• **RAG Pipelines** — retrieval, ranking & hybrid search  
-• **LlamaIndex** — data connectors & retrieval orchestration  
-• **OpenAI API** — GPT models, embeddings & tools  
-• **vLLM** — high-throughput inference serving  
-• **Triton / TensorRT** — GPU-level optimization  
-• **PEFT (LoRA / QLoRA)** — efficient fine-tuning  
-• **Mixtral / Llama 2–3** — optimized open-source LLMs  
-• **GPT-3 / 3.5 / 4** — advanced reasoning & generation  
-• **Vector DBs:** Weaviate • Pinecone • Milvus  
-• **Embedding Models:** OpenAI • SBERT • Instructor  
-• **Agents & Tool Use** — multi-step reasoning systems  
-• **Deployment:** FastAPI • Docker • Kubernetes • Ray Serve  
-• **Monitoring:** MLflow • Grafana • Prometheus  
-
-
----
-
-## **🚀 Projects**
-
-<div style="display: flex; flex-wrap: wrap; gap: 14px;">
-
-  <div style="flex: 1; min-width: 380px;">
-    <p>🍲 <strong><a href="https://github.com/sridhark0555/TasteGPT-Personalized-Recipe-Generator-Using-LLM-s">TasteGPT — Personalized Recipe Generator</a></strong> — LLM-powered RAG system using embeddings & preference modeling for personalized meal generation.</p>
-  </div>
-
-  <div style="flex: 1; min-width: 380px;">
-    <p>🌿 <strong><a href="https://github.com/sridhark0555/AI-Disease-Detection-Real-Time-Plant-Advice-using-LLM-s">Plant Disease Detection & Advice</a></strong> — CNN-based plant disease classification enhanced with LLM-driven agronomy insights.</p>
-  </div>
-
-  <div style="flex: 1; min-width: 380px;">
-    <p>🎨 <strong><a href="https://github.com/sridhark0555/Image-Colorization-Using-GANs--DeepLearning-">Image Colorization using GANs</a></strong> — GAN-driven image restoration pipeline performing realistic colorization through deep generative modeling.</p>
-  </div>
-
-  <div style="flex: 1; min-width: 380px;">
-    <p>🎬 <strong><a href="https://github.com/sridhark0555/Film-Review-Sentiment-Analysis">Film Review Sentiment Analysis</a></strong> — Transformer-based NLP model for sentiment classification using contextual embeddings.</p>
-  </div>
-
-  <div style="flex: 1; min-width: 380px;">
-    <p>🛡️ <strong><a href="https://github.com/sridhark0555/AI-False-Image-Identification-Classifier">Fake Image Identification</a></strong> — CNN-powered forensic image classifier detecting AI-generated and manipulated media.</p>
-  </div>
-
-  <div style="flex: 1; min-width: 380px;">
-    <p>👁️ <strong><a href="https://github.com/sridhark0555/Improving-Glaucoma-Detection-Accuracy-Using-Generative-Adversarial-Networks-Deep-Learning-">Glaucoma Detection Enhancement</a></strong> — GAN-augmented medical imaging pipeline boosting diagnostic accuracy for ophthalmology AI.</p>
-  </div>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-→-d4ff3a?style=for-the-badge&labelColor=0a0a0b)](https://sridhark0555.github.io)
+[![Email](https://img.shields.io/badge/EMAIL-connectwithsridharkandi@gmail.com-ededf0?style=for-the-badge&logo=protonmail&logoColor=d4ff3a&labelColor=0a0a0b)](mailto:connectwithsridharkandi@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-sridharconnects-7c8cff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0b)](https://www.linkedin.com/in/sridharconnects)
 
 </div>
 
 ---
 
-## 🎯 Skills 
+```python
+$ whoami
+> sridhar.kandi  # ml engineer, builder, debugger of edge cases
 
-### 🤖 Generative AI & LLMs  
-🧠 Transformers • 🔁 RAG • 🎛️ LoRA/QLoRA • 🔗 LangChain • 🧩 LangGraph • 📚 LlamaIndex  
-⚡ vLLM • 🗂️ Vector DBs (FAISS, Pinecone)
-
-### 🧠 Machine Learning & Deep Learning  
-🔍 Scikit-learn • 🌲 XGBoost • 🔥 PyTorch  
-🖼️ CNNs • 🔄 RNN/LSTM • 📐 Embeddings
-
-### ⚙️ MLOps & Deployment  
-🐳 Docker • ☸️ Kubernetes • 🚀 FastAPI  
-📈 MLflow • 🧭 Airflow • 🟧 AWS SageMaker
-
-### 📄 NLP & Document Intelligence  
-🤗 Hugging Face • 📝 BERT • 🔎 Semantic Search • 🖨️ OCR
-
-### 🧪 Evaluation & Metrics  
-📊 SHAP • 🎛️ LIME • 🧭 Ragas • 🎯 Precision@K
-
-### 💻 Programming  
-🐍 Python • 🗃️ SQL • 🌱 Git.
+$ cat profile.json
+{
+  "role"     : "Data Scientist @ Capital One",
+  "prev"     : "Data Scientist @ Micron Technology",
+  "focus"    : ["LLMs", "RAG", "MLOps", "Computer Vision", "Forecasting"],
+  "degree"   : "M.S. Data Science · UMBC · 4.0 / 4.0",
+  "shipped"  : ["intent_clf · 150K+ sessions/mo",
+                "LLM-as-judge eval pipeline",
+                "CV defect inspection · -50% time"],
+  "stack"    : "PyTorch · LangGraph · SageMaker · Snowflake",
+  "status"   : "open to senior ML / AI roles ✦"
+}
+```
 
 ---
 
-## **⚡ GitHub Insights**
+## ▌ what i actually ship
 
-### 🏆 Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sridhark0555&theme=radical&no-frame=true&column=7"/>
-</p>
+> 4+ years building **ML & GenAI in production** — fintech and semiconductor manufacturing — in regulated environments where "it works on my machine" doesn't ship.
 
-### 🔥 Contribution Streak
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sridhark0555&theme=radical&hide_border=true"/>
-</p>
-
-### 📊 Activity Graph
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sridhark0555&bg_color=141321&color=fe428e&line=fe428e&area=true&hide_border=true" width="100%"/>
-</p>
+```
+┌──────────────────────────┬─────────────────────────────────────────┐
+│ PRODUCTION_SESSIONS / MO │ 150,000+   LLM-judge auto-scored        │
+│ ESCALATION_REDUCTION     │ -15%       100+ intent classifier       │
+│ INSPECTION_TIME_SAVED    │ -50%       YOLOv8 + PatchCore on CSAM   │
+│ CECL_PIPELINE_RUNTIME    │ 16h → 2h   87% reduction · 3 → 1 owner  │
+│ FRAUD_RECALL             │ 71% → 89%  precision held >92%          │
+│ SKU_FORECAST_MAPE        │ 7-10%      across 5K+ semiconductor SKUs│
+└──────────────────────────┴─────────────────────────────────────────┘
+```
 
 ---
 
-## **🤝 Connect With Me**
-📧 **sridhark1177@gmail.com**  
-🔗 **LinkedIn:** 
+## ▌ stack
+
+```
+GenAI / LLMs   ░ RAG · LLM-as-Judge · LangChain · LangGraph · LlamaIndex
+                 CrewAI · MCP · LoRA / QLoRA · Claude API · OpenAI API
+
+ML / DL        ░ PyTorch · TensorFlow · Scikit-Learn · XGBoost · LightGBM
+                 CNNs · RNN/LSTM · Transformers · Forecasting · Causal Inf.
+
+MLOps          ░ SageMaker · Vertex AI · MLflow · Airflow · FastAPI · Docker
+                 Kubernetes · CI/CD · Drift (PSI/KS) · Retraining Pipelines
+
+Data           ░ Snowflake · PostgreSQL · Spark · PySpark · Kafka · S3
+                 FAISS · Pinecone · Chroma · OpenSearch · DynamoDB
+
+Cloud          ░ AWS · GCP · Azure ML · Databricks
+
+Eval / Rigor   ░ A/B Testing · Champion-Challenger · SHAP · Ragas
+                 Precision@K · ROC-AUC · F1 / KS / PSI · Bias & Fairness
+```
+
+---
+
+## ▌ pinned builds
+
+| | repo | what it is | stack |
+|---|---|---|---|
+| `01` | [Multi-Agent Financial Research](https://github.com/sridhark0555) | ~2hr equity research → 15 min · LangGraph + CrewAI + Claude API + MCP | LangGraph · CrewAI · Claude API |
+| `02` | [Real-Time Fraud Detection](https://github.com/sridhark0555) | 71% → 89% recall on 284K txns @ 99.8:0.2 imbalance · SHAP per-flag attribution | PyTorch · XGBoost · SHAP · Optuna |
+| `03` | [Multi-Source RAG for Tech Docs](https://github.com/sridhark0555) | 5K+ pages · hybrid FAISS + BM25 + RRF · sub-2s latency · chunk-level citations | LlamaIndex · FAISS · HF |
+| `04` | [TasteGPT — Personalized Recipes](https://github.com/sridhark0555/TasteGPT-Personalized-Recipe-Generator-Using-LLM-s) | LLM + RAG with embeddings & preference modeling | RAG · Embeddings · LLMs |
+| `05` | [Plant Disease Detection + LLM Advice](https://github.com/sridhark0555/AI-Disease-Detection-Real-Time-Plant-Advice-using-LLM-s) | CNN classifier paired with LLM agronomy reasoning | CNN · LLMs |
+| `06` | [GAN Image Colorization](https://github.com/sridhark0555/Image-Colorization-Using-GANs--DeepLearning-) | Generative restoration pipeline | GANs · DL |
+
+---
+
+## ▌ track record
+
+```
+[ now ]    Capital One  ───  Data Scientist · Richmond, VA
+                            • Owns 100+ intent classifier on SageMaker
+                            • LLM-as-judge auto-scoring 150K+ sessions/mo
+                            • Champion-challenger A/B with risk sign-off
+                            • Migrated 16+ SAS → Python feature pipelines
+
+[ 2020 ]   Micron       ───  Data Scientist · Hyderabad, IN
+                            • ADC: YOLOv8 + PatchCore @ 91% accuracy
+                            • U-Net flux defect detection · -6% escapes
+                            • FastAPI inference + drift dashboards
+                            • 5K+ SKU forecasting · 7-10% MAPE
+```
+
+---
+
+## ▌ recognition
+
+```
+◆ 2023   UMBC Hackathon                  WINNER          (predictive risk scoring · 48h)
+◆ 2022   Micron Innovation Presentation  1st PLACE       (ADC anomaly detection)
+◆ 2021   National Hackathon · India      1st RUNNER-UP   (real-time analytics · 36h)
+```
+
+---
+
+<div align="center">
+
+### ▌ github
+
+<img src="https://github-readme-stats.vercel.app/api?username=sridhark0555&show_icons=true&hide_border=true&bg_color=0a0a0b&title_color=d4ff3a&icon_color=d4ff3a&text_color=ededf0&ring_color=d4ff3a" height="160"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sridhark0555&layout=compact&hide_border=true&bg_color=0a0a0b&title_color=d4ff3a&text_color=ededf0&langs_count=8" height="160"/>
+
+<img src="https://streak-stats.demolab.com?user=sridhark0555&theme=dark&hide_border=true&background=0a0a0b&stroke=1f1f25&ring=d4ff3a&fire=ff5b3a&currStreakLabel=d4ff3a" height="160"/>
+
+<br><br>
+
+```
+                                ╭───────────────────────────╮
+                                │  let's build something.   │
+                                ╰───────────────────────────╯
+```
+
+**[ portfolio ↗](https://sridhark0555.github.io)** &nbsp;·&nbsp; **[ email ↗](mailto:connectwithsridharkandi@gmail.com)** &nbsp;·&nbsp; **[ linkedin ↗](https://www.linkedin.com/in/sridharconnects)**
+
+<sub>open to senior IC + tech-lead roles · remote / richmond / dc / nyc</sub>
+
+</div>
