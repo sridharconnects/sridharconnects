@@ -4,14 +4,15 @@
 ╔══════════════════════════════════════════════════════════════╗
 ║                                                              ║
 ║   SRIDHAR KANDI · DATA SCIENTIST / ML · AI ENGINEER          ║
-║   richmond, va · open to senior roles · est. 2020            ║
+║   Richmond, VA · Production ML + GenAI · Open to senior roles ║
 ║                                                              ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-→-d4ff3a?style=for-the-badge&labelColor=0a0a0b)](https://sridhark0555.github.io)
-[![Email](https://img.shields.io/badge/EMAIL-connectwithsridharkandi@gmail.com-ededf0?style=for-the-badge&logo=protonmail&logoColor=d4ff3a&labelColor=0a0a0b)](mailto:connectwithsridharkandi@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-View_Work-d4ff3a?style=for-the-badge&labelColor=0a0a0b)](https://sridharconnects.github.io)
+[![Email](https://img.shields.io/badge/EMAIL-Connect-ededf0?style=for-the-badge&logo=gmail&logoColor=d4ff3a&labelColor=0a0a0b)](mailto:connectwithsridharkandi@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-sridharconnects-7c8cff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0b)](https://www.linkedin.com/in/sridharconnects)
+[![GitHub](https://img.shields.io/badge/GITHUB-sridharconnects-ffffff?style=for-the-badge&logo=github&logoColor=d4ff3a&labelColor=0a0a0b)](https://github.com/sridharconnects)
 
 </div>
 
@@ -19,124 +20,179 @@
 
 ```python
 $ whoami
-> sridhar.kandi  # ml engineer, builder, debugger of edge cases
+> sridhar.kandi  # ML engineer who ships measurable AI systems
 
-$ cat profile.json
+$ cat selection_signals.json
 {
-  "role"     : "Data Scientist @ Capital One",
-  "prev"     : "Data Scientist @ Micron Technology",
-  "focus"    : ["LLMs", "RAG", "MLOps", "Computer Vision", "Forecasting"],
+  "current"  : "Data Scientist @ Capital One",
+  "previous" : "Data Scientist @ Micron Technology",
   "degree"   : "M.S. Data Science · UMBC · 4.0 / 4.0",
-  "shipped"  : ["intent_clf · 150K+ sessions/mo",
-                "LLM-as-judge eval pipeline",
-                "CV defect inspection · -50% time"],
-  "stack"    : "PyTorch · LangGraph · SageMaker · Snowflake",
-  "status"   : "open to senior ML / AI roles ✦"
+  "focus"    : ["Agentic AI", "MCP", "LangChain", "LangGraph", "RAG", "MLOps"],
+  "strength" : "building advanced AI systems from prototype to production",
+  "proof"    : ["150K+ sessions/month evaluated",
+                "16h → 2h pipeline optimization",
+                "71% → 89% fraud recall",
+                "50% faster visual inspection workflow"],
+  "status"   : "open to senior ML / AI roles"
 }
 ```
 
 ---
 
-## ▌ what i actually ship
+## ▌ why select me
 
-> 4+ years building **ML & GenAI in production** — fintech and semiconductor manufacturing — in regulated environments where "it works on my machine" doesn't ship.
+I bring **4+ years of production ML, GenAI, and data science experience** across fintech and semiconductor manufacturing. My work is strongest where models have to survive real constraints: scale, latency, auditability, noisy data, risk review, and measurable business impact.
+
+I am currently building with the newer AI stack: **MCP-powered workflows, AI agents, LangChain, LangGraph, RAG systems, LLM evaluation, tool calling, and production MLOps**. I care about the full loop: data, retrieval, reasoning, orchestration, evaluation, deployment, and monitoring.
 
 ```
 ┌──────────────────────────┬─────────────────────────────────────────┐
-│ PRODUCTION_SESSIONS / MO │ 150,000+   LLM-judge auto-scored        │
-│ ESCALATION_REDUCTION     │ -15%       100+ intent classifier       │
-│ INSPECTION_TIME_SAVED    │ -50%       YOLOv8 + PatchCore on CSAM   │
-│ CECL_PIPELINE_RUNTIME    │ 16h → 2h   87% reduction · 3 → 1 owner  │
-│ FRAUD_RECALL             │ 71% → 89%  precision held >92%          │
-│ SKU_FORECAST_MAPE        │ 7-10%      across 5K+ semiconductor SKUs│
+│ PRODUCTION IMPACT        │ WHAT CHANGED                            │
+├──────────────────────────┼─────────────────────────────────────────┤
+│ LLM EVALUATION           │ Auto-scored 150K+ support sessions/mo   │
+│ INTENT CLASSIFICATION    │ 100+ intent model · -15% escalations    │
+│ PIPELINE OPTIMIZATION    │ CECL runtime reduced from 16h → 2h      │
+│ FRAUD MODELING           │ Recall 71% → 89%, precision held >92%    │
+│ COMPUTER VISION          │ Inspection time reduced by 50%          │
+│ FORECASTING              │ 7-10% MAPE across 5K+ semiconductor SKUs│
 └──────────────────────────┴─────────────────────────────────────────┘
 ```
 
+**What reviewers should notice fast:** I do not only train models. I build the evaluation layer, deployment path, monitoring hooks, documentation, and business-facing explanation that make ML usable by real teams.
+
 ---
 
-## ▌ stack
+## ▌ ai command deck
+
+```text
+╭─────────────────────── AI SYSTEMS PILOT MODE ───────────────────────╮
+│                                                                      │
+│  MCP SERVERS        connect tools, APIs, memory, and model workflows │
+│  AGENTIC SYSTEMS    plan, route, retrieve, call tools, and evaluate  │
+│  LANGCHAIN          chains, tools, retrievers, prompts, memory       │
+│  LANGGRAPH          stateful multi-step agents and controlled flows  │
+│  RAG                hybrid search, reranking, citations, eval loops  │
+│  MLOPS              deploy, monitor, explain, retrain, improve       │
+│                                                                      │
+╰──────────────────────────── READY TO SHIP ───────────────────────────╯
+```
+
+My edge is combining **modeling depth** with **systems thinking**: not just a notebook, not just a demo, but AI workflows that can be inspected, measured, improved, and trusted.
+
+---
+
+## ▌ core strengths
 
 ```
-GenAI / LLMs   ░ RAG · LLM-as-Judge · LangChain · LangGraph · LlamaIndex
-                 CrewAI · MCP · LoRA / QLoRA · Claude API · OpenAI API
+Agentic AI     ░ MCP · Tool Calling · Multi-Agent Workflows · LangGraph
+                 LangChain · CrewAI · Planning · Routing · Evaluation
+
+GenAI / LLMs   ░ RAG · LLM-as-Judge · LlamaIndex · Prompt Engineering
+                 LoRA / QLoRA · Claude API · OpenAI API · Guardrails
 
 ML / DL        ░ PyTorch · TensorFlow · Scikit-Learn · XGBoost · LightGBM
                  CNNs · RNN/LSTM · Transformers · Forecasting · Causal Inf.
 
 MLOps          ░ SageMaker · Vertex AI · MLflow · Airflow · FastAPI · Docker
-                 Kubernetes · CI/CD · Drift (PSI/KS) · Retraining Pipelines
+                 Kubernetes · CI/CD · Drift Monitoring · Retraining Pipelines
 
 Data           ░ Snowflake · PostgreSQL · Spark · PySpark · Kafka · S3
                  FAISS · Pinecone · Chroma · OpenSearch · DynamoDB
 
 Cloud          ░ AWS · GCP · Azure ML · Databricks
 
-Eval / Rigor   ░ A/B Testing · Champion-Challenger · SHAP · Ragas
-                 Precision@K · ROC-AUC · F1 / KS / PSI · Bias & Fairness
+Rigor          ░ A/B Testing · Champion-Challenger · SHAP · Ragas
+                 Precision@K · ROC-AUC · F1 · KS · PSI · Bias & Fairness
 ```
 
 ---
 
-## ▌ pinned builds
+## ▌ selected builds
 
-| | repo | what it is | stack |
+| | project | why it matters | stack |
 |---|---|---|---|
-| `01` | [Multi-Agent Financial Research](https://github.com/sridhark0555) | ~2hr equity research → 15 min · LangGraph + CrewAI + Claude API + MCP | LangGraph · CrewAI · Claude API |
-| `02` | [Real-Time Fraud Detection](https://github.com/sridhark0555) | 71% → 89% recall on 284K txns @ 99.8:0.2 imbalance · SHAP per-flag attribution | PyTorch · XGBoost · SHAP · Optuna |
-| `03` | [Multi-Source RAG for Tech Docs](https://github.com/sridhark0555) | 5K+ pages · hybrid FAISS + BM25 + RRF · sub-2s latency · chunk-level citations | LlamaIndex · FAISS · HF |
-| `04` | [TasteGPT — Personalized Recipes](https://github.com/sridhark0555/TasteGPT-Personalized-Recipe-Generator-Using-LLM-s) | LLM + RAG with embeddings & preference modeling | RAG · Embeddings · LLMs |
-| `05` | [Plant Disease Detection + LLM Advice](https://github.com/sridhark0555/AI-Disease-Detection-Real-Time-Plant-Advice-using-LLM-s) | CNN classifier paired with LLM agronomy reasoning | CNN · LLMs |
-| `06` | [GAN Image Colorization](https://github.com/sridhark0555/Image-Colorization-Using-GANs--DeepLearning-) | Generative restoration pipeline | GANs · DL |
+| `01` | [Multi-Agent Financial Research](https://github.com/sridharconnects) | Converts long equity-research workflows into fast, auditable agentic analysis | LangGraph · CrewAI · Claude API · MCP |
+| `02` | [Real-Time Fraud Detection](https://github.com/sridharconnects) | Improves fraud recall from 71% to 89% on highly imbalanced transactions | PyTorch · XGBoost · SHAP · Optuna |
+| `03` | [Multi-Source RAG for Tech Docs](https://github.com/sridharconnects) | Searches 5K+ technical pages with hybrid retrieval, citations, and sub-2s latency | LlamaIndex · FAISS · BM25 · HF |
+| `04` | [TasteGPT - Personalized Recipes](https://github.com/sridharconnects/TasteGPT-Personalized-Recipe-Generator-Using-LLM-s) | Uses LLM + RAG to personalize recipes from preferences and constraints | RAG · Embeddings · LLMs |
+| `05` | [Plant Disease Detection + LLM Advice](https://github.com/sridharconnects/AI-Disease-Detection-Real-Time-Plant-Advice-using-LLM-s) | Pairs image classification with practical LLM-generated agronomy guidance | CNN · LLMs |
+| `06` | [GAN Image Colorization](https://github.com/sridharconnects/Image-Colorization-Using-GANs--DeepLearning-) | Builds a generative restoration pipeline for image colorization | GANs · Deep Learning |
 
 ---
 
 ## ▌ track record
 
-```
+```text
 [ now ]    Capital One  ───  Data Scientist · Richmond, VA
-                            • Owns 100+ intent classifier on SageMaker
-                            • LLM-as-judge auto-scoring 150K+ sessions/mo
-                            • Champion-challenger A/B with risk sign-off
-                            • Migrated 16+ SAS → Python feature pipelines
+                            • Own 100+ intent classifier on SageMaker
+                            • Build LLM-as-judge auto-scoring for 150K+ sessions/month
+                            • Run champion-challenger A/B testing with risk sign-off
+                            • Migrate 16+ SAS feature pipelines into Python workflows
 
 [ 2020 ]   Micron       ───  Data Scientist · Hyderabad, IN
-                            • ADC: YOLOv8 + PatchCore @ 91% accuracy
-                            • U-Net flux defect detection · -6% escapes
-                            • FastAPI inference + drift dashboards
-                            • 5K+ SKU forecasting · 7-10% MAPE
+                            • Built ADC anomaly detection using YOLOv8 + PatchCore
+                            • Developed U-Net flux defect detection to reduce escapes
+                            • Shipped FastAPI inference services and drift dashboards
+                            • Forecasted demand across 5K+ SKUs with 7-10% MAPE
 ```
 
 ---
 
 ## ▌ recognition
 
+```text
+◆ 2023   UMBC Hackathon                  Winner          predictive risk scoring · 48h
+◆ 2022   Micron Innovation Presentation  1st Place       ADC anomaly detection
+◆ 2021   National Hackathon · India      1st Runner-Up   real-time analytics · 36h
 ```
-◆ 2023   UMBC Hackathon                  WINNER          (predictive risk scoring · 48h)
-◆ 2022   Micron Innovation Presentation  1st PLACE       (ADC anomaly detection)
-◆ 2021   National Hackathon · India      1st RUNNER-UP   (real-time analytics · 36h)
+
+---
+
+## ▌ github activity
+
+I use GitHub as a proof-of-work layer: project READMEs, reproducible notebooks, app demos, model pipelines, evaluation notes, and clear technical tradeoffs. The signal I want reviewers to see is not a streak counter. It is that I can frame a problem, build the system, explain the decisions, and leave enough detail for another engineer to evaluate the work.
+
+```text
+┌──────────────────────────┬────────────────────────────────────────────┐
+│ WHAT I SHOW              │ WHY IT MATTERS                             │
+├──────────────────────────┼────────────────────────────────────────────┤
+│ Agentic AI builds        │ MCP, tools, routing, LangChain/LangGraph   │
+│ GenAI / RAG systems      │ Retrieval, grounding, citations, eval flow │
+│ ML case studies          │ Metrics, baselines, explainability, risk   │
+│ Computer vision projects │ CNN / GAN / detection workflows            │
+│ Production habits        │ APIs, Docker, monitoring, clean READMEs    │
+│ Recruiter signal         │ Projects map directly to senior ML work    │
+└──────────────────────────┴────────────────────────────────────────────┘
+```
+
+**Most useful review path:** start with the pinned projects, check the problem framing, then scan the README for data, modeling choices, evaluation metrics, and deployment notes.
+
+[![GitHub Profile](https://img.shields.io/badge/View_GitHub_Profile-sridharconnects-0a0a0b?style=for-the-badge&logo=github&logoColor=d4ff3a&labelColor=ededf0)](https://github.com/sridharconnects)
+
+---
+
+## ▌ currently sharpening
+
+```text
+• Production-grade agent workflows with MCP, LangChain, LangGraph, and CrewAI
+• Evaluation systems for RAG, LLM-as-judge, hallucination checks, and citation quality
+• Tool-calling agents that connect models to APIs, data sources, and decision workflows
+• Responsible AI workflows for model risk, drift monitoring, and explainability
+• High-signal portfolio projects with clear metrics, READMEs, demos, and reproducibility
 ```
 
 ---
 
 <div align="center">
 
-### ▌ github
-
-<img src="https://github-readme-stats.vercel.app/api?username=sridhark0555&show_icons=true&hide_border=true&bg_color=0a0a0b&title_color=d4ff3a&icon_color=d4ff3a&text_color=ededf0&ring_color=d4ff3a" height="160"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sridhark0555&layout=compact&hide_border=true&bg_color=0a0a0b&title_color=d4ff3a&text_color=ededf0&langs_count=8" height="160"/>
-
-<img src="https://streak-stats.demolab.com?user=sridhark0555&theme=dark&hide_border=true&background=0a0a0b&stroke=1f1f25&ring=d4ff3a&fire=ff5b3a&currStreakLabel=d4ff3a" height="160"/>
-
-<br><br>
-
-```
-                                ╭───────────────────────────╮
-                                │  let's build something.   │
-                                ╰───────────────────────────╯
+```text
+╭────────────────────────────────────────────╮
+│  building ML systems that reviewers trust  │
+╰────────────────────────────────────────────╯
 ```
 
-**[ portfolio ↗](https://sridhark0555.github.io)** &nbsp;·&nbsp; **[ email ↗](mailto:connectwithsridharkandi@gmail.com)** &nbsp;·&nbsp; **[ linkedin ↗](https://www.linkedin.com/in/sridharconnects)**
+**[portfolio ↗](https://sridharconnects.github.io)** &nbsp;·&nbsp; **[email ↗](mailto:connectwithsridharkandi@gmail.com)** &nbsp;·&nbsp; **[linkedin ↗](https://www.linkedin.com/in/sridharconnects)** &nbsp;·&nbsp; **[github ↗](https://github.com/sridharconnects)**
 
-<sub>open to senior IC + tech-lead roles · remote / richmond / dc / nyc</sub>
+<sub>open to senior IC and tech-lead roles · remote / Richmond / DC / NYC</sub>
 
 </div>
